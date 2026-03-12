@@ -12,6 +12,6 @@ A continuación, se presenta la secuencia metodológica seguida para el dominio 
 
 * [[1. Instalación de las herramientas]]: Configuración del entorno en VS Code, OSS-CAD-SUITE y gestión de drivers.
 * [[2. Uso del toolchain para diseño en FPGA]]: Verificación del flujo de síntesis, ruteo y carga.
-* [[3. Descarga de la plantilla]]: Organización de la estructura de archivos y manejo de restricciones (.cst).
+* [[3. Descarga de la plantilla]]: Organización de la estructura de archivos y manejo de restricciones.
 * [[4. Primer diseño... Display 7 segmentos]]: Implementación de lógica combinacional y decodificación.
 * [[5. Primer diseño secuencial]]: Desarrollo de sistemas con memoria y estados.
